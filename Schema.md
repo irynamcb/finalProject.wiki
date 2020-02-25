@@ -37,6 +37,9 @@
 | author_id   	| integer   	| not null, indexed, foreign key 	|
 | body        	| text      	| not null                       	|
 | created_at  	| datetime  	| not null                       	|
+| parent_id  	| integer  	| not null, indexed, foreign key        |
+
+* parent_id is the user_id of the wall the post is on
 
 ## comments
 
