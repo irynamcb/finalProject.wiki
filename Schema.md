@@ -60,3 +60,14 @@
 | post_id     	| integer   	| indexed, foreign key           	|
 | comment_id  	| integer   	| indexed, foreign key           	|
 | created_at  	| datetime  	| not null                       	|
+
+## friends
+
+| column name 	| data type 	| details                        	|
+|-------------	|-----------	|--------------------------------	|
+| id          	| integer   	| not null, primary key          	|
+| user_id     	| integer   	| not null, indexed, foreign key 	|
+| friend_id   	| integer   	| not null, indexed, foreign key 	|
+| status      	| string    	| not null                       	|
+
+* status is either friend or request
