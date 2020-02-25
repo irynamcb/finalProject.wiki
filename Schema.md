@@ -16,3 +16,15 @@
 * index on username, unique: true
 * index on email, unique: true
 * index on session_token, unique: true
+
+## user_info
+
+| column name 	| data type 	|             details            	|
+|-----------	|---------	|------------------------------	        |
+| id          	| integer   	| not null, primary key          	|
+| user_id     	| integer   	| not null, indexed, foreign key 	|
+| gender      	| string    	| not null                       	|
+| birthday    	| datetime  	| not null                       	|
+| about       	| string    	|                                	|
+| education   	| string    	|                                	|
+| location    	| string    	|                                	|
