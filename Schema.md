@@ -47,3 +47,13 @@
 | body        	| text      	| not null                       	|
 | created_at  	| datetime  	| not null                       	|
 | post_id     	| integer   	| not null, indexed, foreign key 	|
+
+## likes
+
+| column name 	| data type 	| details                        	|
+|-------------	|-----------	|--------------------------------	|
+| id          	| integer   	| not null, primary key          	|
+| author_id   	| integer   	| not null, indexed, foreign key 	|
+| post_id     	| integer   	| indexed, foreign key           	|
+| comment_id  	| integer   	| indexed, foreign key           	|
+| created_at  	| datetime  	| not null                       	|
