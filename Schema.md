@@ -28,3 +28,12 @@
 | about       	| string    	|                                	|
 | education   	| string    	|                                	|
 | location    	| string    	|                                	|
+
+## posts
+
+| column name 	| data type 	| details                        	|
+|-------------	|-----------	|--------------------------------	|
+| id          	| integer   	| not null, primary key          	|
+| author_id   	| integer   	| not null, indexed, foreign key 	|
+| body        	| text      	| not null                       	|
+| created_at  	| datetime  	| not null                       	|
