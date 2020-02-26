@@ -1,2 +1,2 @@
 Schema
-Sample State
+[Sample State](https://github.com/irynamcb/finalProject/wiki/Sample-State)
