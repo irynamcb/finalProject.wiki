@@ -1,6 +1,6 @@
 # Normalize State
 
-```json
+```
 {
 	posts: {
 		1: {
