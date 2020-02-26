@@ -1,6 +1,6 @@
 # Normalize State
 
-```
+```javascript
 {
 	posts: {
 		1: {
