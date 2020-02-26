@@ -1,1 +1,2 @@
-Welcome to the finalProject wiki!
+Schema
+Sample State
