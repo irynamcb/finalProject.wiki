@@ -43,4 +43,4 @@
 ## friends
 
 * POST /api/friends - create a friend(add friend)
-* DELETE /api/comments/:id - delete a friend(unfriend)
+* DELETE /api/friends/:id - delete a friend(unfriend)
