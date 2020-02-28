@@ -42,5 +42,5 @@
 
 ## `friends`
 
-* `POST /api/friends` - create a friend(add friend)
-* `DELETE /api/friends/:id` - delete a friend(unfriend)
+* `POST /api/friends` - create a friend (add friend)
+* `DELETE /api/friends/:id` - delete a friend (unfriend)
