@@ -2,45 +2,45 @@
 
 # HTML
 
-* GET / StaticPagesController#root
+* `GET / StaticPagesController#root`
 
 # API Endpoints
 
-## users
+## `users`
 
-* POST /api/users - create a user
-* DELETE /api/users/:id - delete a user
-* PATCH /api/users/:id - edit a user
+* `POST /api/users` - create a user
+* `DELETE /api/users/:id` - delete a user
+* `PATCH /api/users/:id` - edit a user
 
-## session
+## `session`
 
-* POST /api/session - log in
-* DELETE /api/session - log out
+* `POST /api/session` - log in
+* `DELETE /api/session` - log out
 
-## posts
+## `posts`
 
-* POST /api/posts - create a post
-* DELETE /api/posts/:id - delete a certain post
-* PATCH /api/posts/:id - edit a post
+* `POST /api/posts` - create a post
+* `DELETE /api/posts/:id` - delete a certain post
+* `PATCH /api/posts/:id` - edit a post
 
-## likes
+## `likes`
 
-* POST /api/likes - create a like
-* DELETE /api/likes/:id - delete a certain like
+* `POST /api/likes` - create a like
+* `DELETE /api/likes/:id` - delete a certain like
 
-## userInfo
+## `userInfo`
 
-* POST /api/userInfo - create info
-* DELETE /api/userInfo/:id - delete info
-* PATCH /api/userInfo/:id - edit info
+* `POST /api/userInfo` - create info
+* `DELETE /api/userInfo/:id` - delete info
+* `PATCH /api/userInfo/:id` - edit info
 
-## comments
+## `comments`
 
-* POST /api/comments - create a comment
-* DELETE /api/comments/:id - delete a comment
-* PATCH /api/comments/:id - edit a comment
+* `POST /api/comments` - create a comment
+* `DELETE /api/comments/:id` - delete a comment
+* `PATCH /api/comments/:id` - edit a comment
 
-## friends
+## `friends`
 
-* POST /api/friends - create a friend(add friend)
-* DELETE /api/friends/:id - delete a friend(unfriend)
+* `POST /api/friends` - create a friend(add friend)
+* `DELETE /api/friends/:id` - delete a friend(unfriend)
