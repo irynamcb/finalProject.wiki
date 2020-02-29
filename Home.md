@@ -2,12 +2,12 @@ Welcome to the facebook clone wiki!
 
 # **Facebook Clone Design Documents**
 
-* MVP List
+* [MVP List](https://github.com/irynamcb/finalProject/wiki/MVP-List)
 
-* Schema
+* [Schema](https://github.com/irynamcb/finalProject/wiki/Schema)
 
-* Sample State
+* [Sample State](https://github.com/irynamcb/finalProject/wiki/Sample-State)
 
-* Frontend routes
+* [Frontend routes](https://github.com/irynamcb/finalProject/wiki/Frontend-Routes)
 
-* Backend routes
+* [Backend routes](https://github.com/irynamcb/finalProject/wiki/Backend-Routes)
