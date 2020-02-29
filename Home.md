@@ -1,9 +1,9 @@
-MVP List
+* MVP List
 
-Schema
+* Schema
 
-Sample State
+* Sample State
 
-Frontend routes
+* Frontend routes
 
-Backend routes
+* Backend routes
