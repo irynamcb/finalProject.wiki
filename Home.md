@@ -1,1 +1,9 @@
-Welcome to the finalProject wiki!
+MVP List
+
+Schema
+
+Sample State
+
+Frontend routes
+
+Backend routes
