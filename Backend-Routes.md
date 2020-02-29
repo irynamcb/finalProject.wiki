@@ -22,6 +22,7 @@
 * `POST /api/posts` - create a post
 * `DELETE /api/posts/:id` - delete a certain post
 * `PATCH /api/posts/:id` - edit a post
+* `GET /api/posts/` - custom index route for post
 
 ## `likes`
 
