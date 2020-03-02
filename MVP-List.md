@@ -1,5 +1,7 @@
 # **MVP List**
 
+_Facebook is a social networking website where users can post comments, share photographs and post links to news or other interesting content on the web, chat live, and watch short-form video._
+
 **1. Hosting on Heroku**
 
 **2. New account creation, login** 
