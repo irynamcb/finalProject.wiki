@@ -146,7 +146,7 @@
 			userId: 3,
 			friendId: 2
 		}
-	}
+	},
         friendRequests: {
 		1: {
 			id: 1,
