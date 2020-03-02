@@ -29,12 +29,6 @@
 * `POST /api/likes` - create a like
 * `DELETE /api/likes/:id` - delete a certain like
 
-## `userInfo`
-
-* `POST /api/userInfo` - create info
-* `DELETE /api/userInfo/:id` - delete info
-* `PATCH /api/userInfo/:id` - edit info
-
 ## `comments`
 
 * `POST /api/comments` - create a comment
