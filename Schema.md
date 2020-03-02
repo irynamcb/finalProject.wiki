@@ -12,22 +12,15 @@
 | `session_token`   	| string    	| not null, indexed, unique 	|
 | `created_at`      	| datetime  	| not null                  	|
 | `updated_at`      	| datetime  	| not null                  	|
+| `gender`              | string    	| not null                      |
+| `birthday`   	        | datetime  	| not null                      |
+| `about`      	        | string    	|                               |
+| `education`  	        | string    	|                               |
+| `location`  	        | string    	|                               |
 
 * index on username, unique: true
 * index on email, unique: true
 * index on session_token, unique: true
-
-## `user_info`
-
-| column name 	| data type 	|             details            	|
-|-----------	|---------	|------------------------------	        |
-| `id`         	| integer   	| not null, primary key          	|
-| `user_id`    	| integer   	| not null, indexed, foreign key 	|
-| `gender`      | string    	| not null                       	|
-| `birthday`   	| datetime  	| not null                       	|
-| `about`      	| string    	|                                	|
-| `education`  	| string    	|                                	|
-| `location`  	| string    	|                                	|
 
 ## `posts`
 
@@ -53,21 +46,28 @@
 
 ## `likes`
 
-| column name 	| data type 	| details                        	|
-|-------------	|-----------	|--------------------------------	|
-| `id`          | integer   	| not null, primary key          	|
-| `author_id`  	| integer   	| not null, indexed, foreign key 	|
-| `post_id`    	| integer   	| indexed, foreign key           	|
-| `comment_id` 	| integer   	| indexed, foreign key           	|
-| `created_at` 	| datetime  	| not null                       	|
+| column name 	 | data type 	| details                        	|
+|-------------	 |-----------	|--------------------------------	|
+| `id`           | integer   	| not null, primary key          	|
+| `author_id`  	 | integer   	| not null, indexed, foreign key 	|
+| `likeable_id`  | integer   	| indexed, foreign key           	|
+| `likeable_type`| string   	| not null        	                |
+| `created_at` 	 | datetime  	| not null                       	|
 
-## `friends`
+* polymorphic associations, `author_id` - a person who create a like
+
+## `friendships`
 
 | column name 	| data type 	| details                        	|
 |-------------	|-----------	|--------------------------------	|
 | `id`         	| integer   	| not null, primary key          	|
 | `user_id`    	| integer   	| not null, indexed, foreign key 	|
 | `friend_id`  	| integer   	| not null, indexed, foreign key 	|
-| `status`     	| string    	| not null                       	|
 
-* status is either friend or request
+## `friend_requests`
+
+| column name 	| data type 	| details                        	|
+|-------------	|-----------	|--------------------------------	|
+| `id`         	| integer   	| not null, primary key          	|
+| `user_id`    	| integer   	| not null, indexed, foreign key 	|
+| `friend_id`  	| integer   	| not null, indexed, foreign key 	|
