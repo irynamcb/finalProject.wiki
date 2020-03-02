@@ -35,7 +35,14 @@
 * `DELETE /api/comments/:id` - delete a comment
 * `PATCH /api/comments/:id` - edit a comment
 
-## `friends`
+## `friendships`
 
-* `POST /api/friends` - create a friend (add friend)
-* `DELETE /api/friends/:id` - delete a friend (unfriend)
+* `POST /api/friendships` - create a friendship (add friend)
+* `DELETE /api/friendships/:id` - delete a friendship (unfriend)
+* `GET /api/friendships/` - list of friends
+
+## `friend_requests`
+
+* `POST /api/friend_requests` - create a friend request
+* `DELETE /api/friend_requests/:id` - delete a friend request (cancel a friend request)
+* `GET /api/friend_requests/` - list of friend requests
