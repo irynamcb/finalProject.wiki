@@ -156,7 +156,7 @@
         }
     },
     ui: {
-        modal: true/ false
+        modal: true/false
     },
     errors: {
         login: ["Incorrect username/password"]
