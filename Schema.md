@@ -54,7 +54,7 @@
 |-------------	 |-----------	|--------------------------------	|
 | `id`           | integer   	| not null, primary key          	|
 | `author_id`  	 | integer   	| not null, indexed, foreign key 	|
-| `likeable_id`  | integer   	| indexed, foreign key           	|
+| `likeable_id`  | integer   	| not null, indexed, foreign key        |
 | `likeable_type`| string   	| not null        	                |
 | `created_at` 	 | datetime  	| not null                       	|
 
