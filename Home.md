@@ -2,7 +2,7 @@ Welcome to the facebook clone wiki!
 
 # **Facebook Clone Design Documents**
 
-* [Facebook clone Live](https://github.com/irynamcb/finalProject/wiki/Home)
+[Facebook clone Live](https://github.com/irynamcb/finalProject/wiki/Home)
 
 * [MVP List](https://github.com/irynamcb/finalProject/wiki/MVP-List)
 
