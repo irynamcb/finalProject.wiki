@@ -32,6 +32,8 @@
 | `parent_id`  	| integer  	| not null, indexed, foreign key        |
 
 * `parent_id` is the `user_id` of the wall the post is on
+* `author_id` references `users`
+* `parent_id` references `users`
 
 ## `comments`
 
@@ -42,6 +44,9 @@
 | `body`       	| text      	| not null                       	|
 | `created_at` 	| datetime  	| not null                       	|
 | `post_id`    	| integer   	| not null, indexed, foreign key 	|
+
+* `author_id` references `users`
+* `post_id` references `posts`
 
 ## `likes`
 
@@ -54,6 +59,8 @@
 | `created_at` 	 | datetime  	| not null                       	|
 
 * polymorphic associations, `author_id` - a person who create a like
+* `author_id` references `users`
+* references `:likeable, polymorphic: true`
 
 ## `friendships`
 
@@ -63,6 +70,9 @@
 | `user_id`    	| integer   	| not null, indexed, foreign key 	|
 | `friend_id`  	| integer   	| not null, indexed, foreign key 	|
 
+* `user_id` references `users`
+* `friend_id` references `users`
+
 ## `friend_requests`
 
 | column name 	| data type 	| details                        	|
@@ -70,3 +80,6 @@
 | `id`         	| integer   	| not null, primary key          	|
 | `user_id`    	| integer   	| not null, indexed, foreign key 	|
 | `friend_id`  	| integer   	| not null, indexed, foreign key 	|
+
+* `user_id` references `users`
+* `friend_id` references `users`
