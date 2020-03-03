@@ -18,8 +18,8 @@
 | `education`  	        | string    	|                               |
 | `location`  	        | string    	|                               |
 
-* index on email, unique: true
-* index on session_token, unique: true
+* index on `email, unique: true`
+* index on `session_token, unique: true`
 
 ## `posts`
 
@@ -31,7 +31,7 @@
 | `created_at`  | datetime  	| not null                       	|
 | `parent_id`  	| integer  	| not null, indexed, foreign key        |
 
-* parent_id is the user_id of the wall the post is on
+* `parent_id` is the `user_id` of the wall the post is on
 
 ## `comments`
 
