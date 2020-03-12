@@ -15,6 +15,7 @@ _Facebook is a social networking website where users can post comments, share ph
   * Users can add/delete friends
 
 ### **5. Comments/posting on each others’ walls**
+  * Users can leave posts on each others' walls
   * Users can leave comments on posts
   * Users can leave comments on other comments (Bonus)
 
